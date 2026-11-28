@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.IO.Hashing" Version="11.0.0-rc.3.26522.148" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LUMOS.UI/LUMOS.UI.csproj" />
+    <ProjectReference Include="../LUMOS.Core/LUMOS.Core.csproj" />
+    <ProjectReference Include="../LUMOS.Sdk/LUMOS.Sdk.csproj" />
+    <ProjectReference Include="../LUMOS.Shell/LUMOS.Shell.csproj" />
+  </ItemGroup>
+</Project>

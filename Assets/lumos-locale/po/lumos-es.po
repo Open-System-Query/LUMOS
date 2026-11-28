@@ -1,0 +1,382 @@
+# LUMOS OS GNU Gettext Message Catalog
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about_phone"
+msgstr "Acerca del teléfono"
+
+msgid "about_phone_sub"
+msgstr "Nombre del dispositivo y compilación"
+
+msgid "accent_color"
+msgstr "Color de acento"
+
+msgid "accessibility"
+msgstr "Accesibilidad"
+
+msgid "accessibility_sub"
+msgstr "Lector de pantalla, contraste, botones"
+
+msgid "all_apps"
+msgstr "Todas las apps"
+
+msgid "app_actions"
+msgstr "Acciones de app"
+
+msgid "appearance"
+msgstr "Apariencia"
+
+msgid "apps"
+msgstr "Aplicaciones"
+
+msgid "back"
+msgstr "Atrás"
+
+msgid "battery"
+msgstr "Batería"
+
+msgid "battery_saver"
+msgstr "Ahorro de batería"
+
+msgid "battery_saver_auto_hint"
+msgstr "Se activa automáticamente bajo 25%"
+
+msgid "battery_saver_on"
+msgstr "Ahorro de batería activado"
+
+msgid "battery_sub"
+msgstr "Nivel, carga y ahorro de energía"
+
+msgid "brightness"
+msgstr "Brillo"
+
+msgid "browser"
+msgstr "Navegador"
+
+msgid "build_number"
+msgstr "Número de compilación"
+
+msgid "calculator"
+msgstr "Calculadora"
+
+msgid "camera"
+msgstr "Cámara"
+
+msgid "camera_desc"
+msgstr "Los sensores aparecerán aquí cuando el controlador esté activo."
+
+msgid "camera_ready"
+msgstr "Preparando cámara"
+
+msgid "cancel"
+msgstr "Cancelar"
+
+msgid "charging"
+msgstr "Cargando"
+
+msgid "close"
+msgstr "Cerrar"
+
+msgid "confirm"
+msgstr "Confirmar"
+
+msgid "connectivity"
+msgstr "Conectividad"
+
+msgid "connectivity_sub"
+msgstr "Wi-Fi, móvil, ubicación, audio"
+
+msgid "contacts"
+msgstr "Contactos"
+
+msgid "dark"
+msgstr "Oscuro"
+
+msgid "dev_already"
+msgstr "Las opciones de desarrollador ya están activas"
+
+msgid "dev_disabled"
+msgstr "Opciones de desarrollador desactivadas"
+
+msgid "dev_unlocked"
+msgstr "Opciones de desarrollador activadas"
+
+msgid "developer_options"
+msgstr "Opciones de desarrollador"
+
+msgid "developer_sub"
+msgstr "Terminal USB, paquetes, LUMUI"
+
+msgid "display_nav"
+msgstr "Pantalla y navegación"
+
+msgid "display_nav_sub"
+msgstr "Brillo y barra de navegación"
+
+msgid "down"
+msgstr "Abajo"
+
+msgid "earlier_today"
+msgstr "Hoy antes"
+
+msgid "earphone_antenna_needed"
+msgstr "Conecta auriculares de 3,5 mm como antena FM"
+
+msgid "earphone_connected"
+msgstr "Auriculares de 3,5 mm conectados"
+
+msgid "extra_large"
+msgstr "Muy grande"
+
+msgid "files"
+msgstr "Archivos"
+
+msgid "files_media"
+msgstr "Archivos y medios"
+
+msgid "filter_all"
+msgstr "Todas"
+
+msgid "filter_linux"
+msgstr "Linux"
+
+msgid "filter_system"
+msgstr "Sistema"
+
+msgid "fm_radio"
+msgstr "Radio FM"
+
+msgid "free_storage"
+msgstr "Almacenamiento libre"
+
+msgid "get_app"
+msgstr "Instalar"
+
+msgid "guided_controls"
+msgstr "Botones guiados"
+
+msgid "guided_controls_desc"
+msgstr "Navegar sin gestos mediante botones"
+
+msgid "high_contrast"
+msgstr "Alto contraste"
+
+msgid "high_contrast_desc"
+msgstr "Máximo contraste en textos y bordes"
+
+msgid "home"
+msgstr "Inicio"
+
+msgid "installed"
+msgstr "Instalada"
+
+msgid "language_region"
+msgstr "Idioma y región"
+
+msgid "language_sub"
+msgstr "Idioma de pantalla y formato de fecha"
+
+msgid "large"
+msgstr "Grande"
+
+msgid "light"
+msgstr "Claro"
+
+msgid "lock"
+msgstr "Bloquear"
+
+msgid "manage"
+msgstr "Gestionar"
+
+msgid "memory_usage"
+msgstr "Uso de memoria"
+
+msgid "music"
+msgstr "Música"
+
+msgid "nav_always"
+msgstr "Siempre visible"
+
+msgid "nav_auto"
+msgstr "Automático"
+
+msgid "nav_bar"
+msgstr "Barra de navegación virtual"
+
+msgid "nav_hidden"
+msgstr "Oculta"
+
+msgid "news"
+msgstr "Noticias"
+
+msgid "next"
+msgstr "Siguiente"
+
+msgid "no_open_apps"
+msgstr "No hay apps abiertas"
+
+msgid "no_open_apps_desc"
+msgstr "Las aplicaciones abiertas aparecen aquí."
+
+msgid "notes"
+msgstr "Notas"
+
+msgid "notifications"
+msgstr "Notificaciones"
+
+msgid "off"
+msgstr "Desactivado"
+
+msgid "on"
+msgstr "Activado"
+
+msgid "on_battery"
+msgstr "Con batería"
+
+msgid "open_apps"
+msgstr "Abiertas"
+
+msgid "open_apps_sub"
+msgstr "Desliza o toca una vista previa para continuar"
+
+msgid "open_apps_title"
+msgstr "Apps abiertas"
+
+msgid "personalization"
+msgstr "Personalización"
+
+msgid "personalization_sub"
+msgstr "Apariencia, color de acento, texto"
+
+msgid "personalize"
+msgstr "Personalizar"
+
+msgid "photos"
+msgstr "Fotos"
+
+msgid "power_menu"
+msgstr "Energía"
+
+msgid "power_off"
+msgstr "Apagar"
+
+msgid "previous"
+msgstr "Anterior"
+
+msgid "quick"
+msgstr "Rápido"
+
+msgid "quick_actions"
+msgstr "Acciones rápidas"
+
+msgid "recent_moments"
+msgstr "Momentos recientes"
+
+msgid "reduced_motion"
+msgstr "Reducir movimiento"
+
+msgid "reduced_motion_desc"
+msgstr "Usar transiciones más suaves"
+
+msgid "restart"
+msgstr "Reiniciar"
+
+msgid "restart_usb"
+msgstr "Reiniciar en modo USB"
+
+msgid "running_processes"
+msgstr "Procesos activos"
+
+msgid "screen_reader"
+msgstr "Lector de pantalla"
+
+msgid "screen_reader_desc"
+msgstr "Leer elementos en voz alta con subtítulos"
+
+msgid "search"
+msgstr "Buscar"
+
+msgid "search_placeholder"
+msgstr "Buscar apps, acciones, archivos"
+
+msgid "select"
+msgstr "Elegir"
+
+msgid "settings"
+msgstr "Ajustes"
+
+msgid "sleep_hint"
+msgstr "Toca dos veces o pulsa Encendido"
+
+msgid "speak"
+msgstr "Leer"
+
+msgid "standard"
+msgstr "Estándar"
+
+msgid "store"
+msgstr "LUMOS Store"
+
+msgid "suggested_apps"
+msgstr "Apps sugeridas"
+
+msgid "swipe_pin"
+msgstr "Desliza hacia arriba para el PIN"
+
+msgid "swipe_unlock"
+msgstr "Desliza hacia arriba para desbloquear"
+
+msgid "switch_to"
+msgstr "Abrir"
+
+msgid "terminal"
+msgstr "Terminal"
+
+msgid "test_toast"
+msgstr "Aviso de prueba"
+
+msgid "text_size"
+msgstr "Tamaño de texto"
+
+msgid "timeline"
+msgstr "Cronología"
+
+msgid "timeline_sub"
+msgstr "Notificaciones, agenda y actividad reciente"
+
+msgid "today"
+msgstr "Hoy"
+
+msgid "ui_frontend"
+msgstr "Motor UI"
+
+msgid "unlock"
+msgstr "Desbloquear"
+
+msgid "up"
+msgstr "Arriba"
+
+msgid "up_next"
+msgstr "A continuación"
+
+msgid "web"
+msgstr "Web"
+
+msgid "weekend_kicker"
+msgstr "EDICIÓN DE FIN DE SEMANA"
+
+msgid "weekend_sub"
+msgstr "5 destinos cercanos ›"
+
+msgid "weekend_title"
+msgstr "Escapadas\nde fin de semana"
+
+msgid "wifi"
+msgstr "Wi-Fi"
+
+msgid "your_soundtrack"
+msgstr "Tu banda sonora"
+

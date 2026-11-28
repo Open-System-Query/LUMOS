@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>lumos-shell</AssemblyName>
+    <RootNamespace>LUMOS.Shell</RootNamespace>
+    <TargetFramework>net11.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PublishAot>true</PublishAot>
+    <OptimizationPreference>Speed</OptimizationPreference>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="LUMOS.SelfTest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LUMOS.UI\LUMOS.UI.csproj" />
+    <ProjectReference Include="..\LUMOS.Core\LUMOS.Core.csproj" />
+    <ProjectReference Include="..\LUMOS.Sdk\LUMOS.Sdk.csproj" />
+  </ItemGroup>
+
+  <!-- Optional composed LUMOS-App-* repositories generated from apps.json by WPO-Builder -->
+  <Import Project="$(MSBuildThisFileDirectory)..\..\apps.generated.targets"
+          Condition="Exists('$(MSBuildThisFileDirectory)..\..\apps.generated.targets')" />
+</Project>

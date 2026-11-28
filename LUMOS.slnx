@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Operating System/">
+    <Project Path="Source/LUMOS.UI/LUMOS.UI.csproj" />
+    <Project Path="Source/LUMOS.Core/LUMOS.Core.csproj" />
+    <Project Path="Source/LUMOS.Sdk/LUMOS.Sdk.csproj" />
+    <Project Path="Source/LUMOS.Shell/LUMOS.Shell.csproj" />
+    <Project Path="Source/LUMOS.Ldb/LUMOS.Ldb.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Source/LUMOS.SelfTest/LUMOS.SelfTest.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,382 @@
+# LUMOS OS GNU Gettext Message Catalog
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about_phone"
+msgstr "About phone"
+
+msgid "about_phone_sub"
+msgstr "Device name, software and build"
+
+msgid "accent_color"
+msgstr "Accent color"
+
+msgid "accessibility"
+msgstr "Accessibility"
+
+msgid "accessibility_sub"
+msgstr "Screen reader, contrast, guided controls"
+
+msgid "all_apps"
+msgstr "All apps"
+
+msgid "app_actions"
+msgstr "App actions"
+
+msgid "appearance"
+msgstr "Appearance"
+
+msgid "apps"
+msgstr "Apps"
+
+msgid "back"
+msgstr "Back"
+
+msgid "battery"
+msgstr "Battery"
+
+msgid "battery_saver"
+msgstr "Battery saver"
+
+msgid "battery_saver_auto_hint"
+msgstr "Turns on automatically below 25%"
+
+msgid "battery_saver_on"
+msgstr "Battery saver is on"
+
+msgid "battery_sub"
+msgstr "Level, charging and battery saver"
+
+msgid "brightness"
+msgstr "Brightness"
+
+msgid "browser"
+msgstr "Browser"
+
+msgid "build_number"
+msgstr "Build number"
+
+msgid "calculator"
+msgstr "Calculator"
+
+msgid "camera"
+msgstr "Camera"
+
+msgid "camera_desc"
+msgstr "Rear and front sensors will appear here once the camera pipeline is active."
+
+msgid "camera_ready"
+msgstr "Camera hardware is being prepared"
+
+msgid "cancel"
+msgstr "Cancel"
+
+msgid "charging"
+msgstr "Charging"
+
+msgid "close"
+msgstr "Close"
+
+msgid "confirm"
+msgstr "Confirm"
+
+msgid "connectivity"
+msgstr "Connectivity"
+
+msgid "connectivity_sub"
+msgstr "Wi-Fi, cellular, location, audio"
+
+msgid "contacts"
+msgstr "Contacts"
+
+msgid "dark"
+msgstr "Dark"
+
+msgid "dev_already"
+msgstr "Developer options are already enabled"
+
+msgid "dev_disabled"
+msgstr "Developer options turned off"
+
+msgid "dev_unlocked"
+msgstr "Developer options enabled"
+
+msgid "developer_options"
+msgstr "Developer options"
+
+msgid "developer_sub"
+msgstr "USB terminal, packages, LUMUI inspector"
+
+msgid "display_nav"
+msgstr "Display and navigation"
+
+msgid "display_nav_sub"
+msgstr "Brightness and navigation bar"
+
+msgid "down"
+msgstr "Down"
+
+msgid "earlier_today"
+msgstr "Earlier today"
+
+msgid "earphone_antenna_needed"
+msgstr "Connect wired 3.5mm earphones as FM antenna"
+
+msgid "earphone_connected"
+msgstr "3.5mm earphone antenna connected"
+
+msgid "extra_large"
+msgstr "Extra large"
+
+msgid "files"
+msgstr "Files"
+
+msgid "files_media"
+msgstr "Files and media"
+
+msgid "filter_all"
+msgstr "All"
+
+msgid "filter_linux"
+msgstr "Linux"
+
+msgid "filter_system"
+msgstr "System"
+
+msgid "fm_radio"
+msgstr "FM Radio"
+
+msgid "free_storage"
+msgstr "Free storage"
+
+msgid "get_app"
+msgstr "Install"
+
+msgid "guided_controls"
+msgstr "Guided buttons"
+
+msgid "guided_controls_desc"
+msgstr "Step through controls using dedicated buttons"
+
+msgid "high_contrast"
+msgstr "High contrast"
+
+msgid "high_contrast_desc"
+msgstr "Use maximum contrast for text and borders"
+
+msgid "home"
+msgstr "Home"
+
+msgid "installed"
+msgstr "Installed"
+
+msgid "language_region"
+msgstr "Language and region"
+
+msgid "language_sub"
+msgstr "Display language and date format"
+
+msgid "large"
+msgstr "Large"
+
+msgid "light"
+msgstr "Light"
+
+msgid "lock"
+msgstr "Lock"
+
+msgid "manage"
+msgstr "Manage"
+
+msgid "memory_usage"
+msgstr "Memory usage"
+
+msgid "music"
+msgstr "Music"
+
+msgid "nav_always"
+msgstr "Always on"
+
+msgid "nav_auto"
+msgstr "Automatic"
+
+msgid "nav_bar"
+msgstr "Virtual navigation bar"
+
+msgid "nav_hidden"
+msgstr "Hidden"
+
+msgid "news"
+msgstr "News"
+
+msgid "next"
+msgstr "Next"
+
+msgid "no_open_apps"
+msgstr "No open apps"
+
+msgid "no_open_apps_desc"
+msgstr "Apps you open appear here so you can switch or close them."
+
+msgid "notes"
+msgstr "Notes"
+
+msgid "notifications"
+msgstr "Notifications"
+
+msgid "off"
+msgstr "Off"
+
+msgid "on"
+msgstr "On"
+
+msgid "on_battery"
+msgstr "On battery"
+
+msgid "open_apps"
+msgstr "Open"
+
+msgid "open_apps_sub"
+msgstr "Swipe horizontally or tap a preview to resume"
+
+msgid "open_apps_title"
+msgstr "Open apps"
+
+msgid "personalization"
+msgstr "Personalization"
+
+msgid "personalization_sub"
+msgstr "Appearance, accent color, text size"
+
+msgid "personalize"
+msgstr "Personalize"
+
+msgid "photos"
+msgstr "Photos"
+
+msgid "power_menu"
+msgstr "Power"
+
+msgid "power_off"
+msgstr "Power off"
+
+msgid "previous"
+msgstr "Previous"
+
+msgid "quick"
+msgstr "Quick"
+
+msgid "quick_actions"
+msgstr "Quick actions"
+
+msgid "recent_moments"
+msgstr "Recent moments"
+
+msgid "reduced_motion"
+msgstr "Reduced motion"
+
+msgid "reduced_motion_desc"
+msgstr "Use gentler transitions across the system"
+
+msgid "restart"
+msgstr "Restart"
+
+msgid "restart_usb"
+msgstr "Restart to USB mode"
+
+msgid "running_processes"
+msgstr "Running OS processes"
+
+msgid "screen_reader"
+msgstr "Screen reader"
+
+msgid "screen_reader_desc"
+msgstr "Speak items aloud and show live captions"
+
+msgid "search"
+msgstr "Search"
+
+msgid "search_placeholder"
+msgstr "Search apps, actions, files"
+
+msgid "select"
+msgstr "Select"
+
+msgid "settings"
+msgstr "Settings"
+
+msgid "sleep_hint"
+msgstr "Double tap screen or press Power to wake"
+
+msgid "speak"
+msgstr "Speak"
+
+msgid "standard"
+msgstr "Standard"
+
+msgid "store"
+msgstr "LUMOS Store"
+
+msgid "suggested_apps"
+msgstr "Suggested apps"
+
+msgid "swipe_pin"
+msgstr "Swipe up for passcode"
+
+msgid "swipe_unlock"
+msgstr "Swipe up to unlock"
+
+msgid "switch_to"
+msgstr "Open"
+
+msgid "terminal"
+msgstr "Terminal"
+
+msgid "test_toast"
+msgstr "Sample toast"
+
+msgid "text_size"
+msgstr "Text size"
+
+msgid "timeline"
+msgstr "Timeline"
+
+msgid "timeline_sub"
+msgstr "Notifications, schedule and recent activity"
+
+msgid "today"
+msgstr "Today"
+
+msgid "ui_frontend"
+msgstr "UI Frontend"
+
+msgid "unlock"
+msgstr "Unlock"
+
+msgid "up"
+msgstr "Up"
+
+msgid "up_next"
+msgstr "Up next"
+
+msgid "web"
+msgstr "Web"
+
+msgid "weekend_kicker"
+msgstr "THE WEEKEND EDITION"
+
+msgid "weekend_sub"
+msgstr "5 great getaways nearby ›"
+
+msgid "weekend_title"
+msgstr "Weekend\nEscapes"
+
+msgid "wifi"
+msgstr "Wi-Fi"
+
+msgid "your_soundtrack"
+msgstr "Your soundtrack"
+

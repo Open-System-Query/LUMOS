@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "sdkVersion": "1.0.0",
+  "apps": [
+    {
+      "id": "battery",
+      "repo": "LUMOS-App-Battery",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Battery.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Battery/LUMOS.App.Battery.csproj",
+      "registrar": "LUMOS.App.Battery.AppModule"
+    },
+    {
+      "id": "browser",
+      "repo": "LUMOS-App-Browser",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Browser.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Browser/LUMOS.App.Browser.csproj",
+      "registrar": "LUMOS.App.Browser.AppModule"
+    },
+    {
+      "id": "calculator",
+      "repo": "LUMOS-App-Calculator",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Calculator.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Calculator/LUMOS.App.Calculator.csproj",
+      "registrar": "LUMOS.App.Calculator.AppModule"
+    },
+    {
+      "id": "calendar",
+      "repo": "LUMOS-App-Calendar",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Calendar.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Calendar/LUMOS.App.Calendar.csproj",
+      "registrar": "LUMOS.App.Calendar.AppModule"
+    },
+    {
+      "id": "camera",
+      "repo": "LUMOS-App-Camera",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Camera.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Camera/LUMOS.App.Camera.csproj",
+      "registrar": "LUMOS.App.Camera.AppModule"
+    },
+    {
+      "id": "clock",
+      "repo": "LUMOS-App-Clock",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Clock.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Clock/LUMOS.App.Clock.csproj",
+      "registrar": "LUMOS.App.Clock.AppModule"
+    },
+    {
+      "id": "compass",
+      "repo": "LUMOS-App-Compass",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Compass.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Compass/LUMOS.App.Compass.csproj",
+      "registrar": "LUMOS.App.Compass.AppModule"
+    },
+    {
+      "id": "files",
+      "repo": "LUMOS-App-Files",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Files.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Files/LUMOS.App.Files.csproj",
+      "registrar": "LUMOS.App.Files.AppModule"
+    },
+    {
+      "id": "mail",
+      "repo": "LUMOS-App-Mail",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Mail.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Mail/LUMOS.App.Mail.csproj",
+      "registrar": "LUMOS.App.Mail.AppModule"
+    },
+    {
+      "id": "maps",
+      "repo": "LUMOS-App-Maps",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Maps.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Maps/LUMOS.App.Maps.csproj",
+      "registrar": "LUMOS.App.Maps.AppModule"
+    },
+    {
+      "id": "marketplace",
+      "repo": "LUMOS-App-Marketplace",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Marketplace.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Marketplace/LUMOS.App.Marketplace.csproj",
+      "registrar": "LUMOS.App.Marketplace.AppModule"
+    },
+    {
+      "id": "messenger",
+      "repo": "LUMOS-App-Messenger",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Messenger.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Messenger/LUMOS.App.Messenger.csproj",
+      "registrar": "LUMOS.App.Messenger.AppModule"
+    },
+    {
+      "id": "music",
+      "repo": "LUMOS-App-Music",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Music.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Music/LUMOS.App.Music.csproj",
+      "registrar": "LUMOS.App.Music.AppModule"
+    },
+    {
+      "id": "notes",
+      "repo": "LUMOS-App-Notes",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Notes.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Notes/LUMOS.App.Notes.csproj",
+      "registrar": "LUMOS.App.Notes.AppModule"
+    },
+    {
+      "id": "people",
+      "repo": "LUMOS-App-People",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-People.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.People/LUMOS.App.People.csproj",
+      "registrar": "LUMOS.App.People.AppModule"
+    },
+    {
+      "id": "photos",
+      "repo": "LUMOS-App-Photos",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Photos.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Photos/LUMOS.App.Photos.csproj",
+      "registrar": "LUMOS.App.Photos.AppModule"
+    },
+    {
+      "id": "radio",
+      "repo": "LUMOS-App-Radio",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Radio.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Radio/LUMOS.App.Radio.csproj",
+      "registrar": "LUMOS.App.Radio.AppModule"
+    },
+    {
+      "id": "recorder",
+      "repo": "LUMOS-App-Recorder",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Recorder.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Recorder/LUMOS.App.Recorder.csproj",
+      "registrar": "LUMOS.App.Recorder.AppModule"
+    },
+    {
+      "id": "tasks",
+      "repo": "LUMOS-App-Tasks",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Tasks.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Tasks/LUMOS.App.Tasks.csproj",
+      "registrar": "LUMOS.App.Tasks.AppModule"
+    },
+    {
+      "id": "terminal",
+      "repo": "LUMOS-App-Terminal",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Terminal.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Terminal/LUMOS.App.Terminal.csproj",
+      "registrar": "LUMOS.App.Terminal.AppModule"
+    },
+    {
+      "id": "video",
+      "repo": "LUMOS-App-Video",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Video.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Video/LUMOS.App.Video.csproj",
+      "registrar": "LUMOS.App.Video.AppModule"
+    },
+    {
+      "id": "weather",
+      "repo": "LUMOS-App-Weather",
+      "url": "https://github.com/Open-System-Query/LUMOS-App-Weather.git",
+      "ref": "main",
+      "project": "Source/LUMOS.App.Weather/LUMOS.App.Weather.csproj",
+      "registrar": "LUMOS.App.Weather.AppModule"
+    }
+  ]
+}

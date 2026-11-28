@@ -1,0 +1,382 @@
+# LUMOS OS GNU Gettext Message Catalog
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about_phone"
+msgstr "Über das Telefon"
+
+msgid "about_phone_sub"
+msgstr "Gerätename, Software und Build"
+
+msgid "accent_color"
+msgstr "Akzentfarbe"
+
+msgid "accessibility"
+msgstr "Barrierefreiheit"
+
+msgid "accessibility_sub"
+msgstr "Screenreader, Kontrast, Tasten"
+
+msgid "all_apps"
+msgstr "Alle Apps"
+
+msgid "app_actions"
+msgstr "App-Aktionen"
+
+msgid "appearance"
+msgstr "Erscheinungsbild"
+
+msgid "apps"
+msgstr "Apps"
+
+msgid "back"
+msgstr "Zurück"
+
+msgid "battery"
+msgstr "Akku"
+
+msgid "battery_saver"
+msgstr "Stromsparmodus"
+
+msgid "battery_saver_auto_hint"
+msgstr "Aktiviert sich automatisch unter 25%"
+
+msgid "battery_saver_on"
+msgstr "Stromsparmodus ist aktiv"
+
+msgid "battery_sub"
+msgstr "Ladestand und Stromsparmodus"
+
+msgid "brightness"
+msgstr "Helligkeit"
+
+msgid "browser"
+msgstr "Browser"
+
+msgid "build_number"
+msgstr "Build-Nummer"
+
+msgid "calculator"
+msgstr "Rechner"
+
+msgid "camera"
+msgstr "Kamera"
+
+msgid "camera_desc"
+msgstr "Kameras erscheinen hier, sobald der Treiber aktiv ist."
+
+msgid "camera_ready"
+msgstr "Kamera wird vorbereitet"
+
+msgid "cancel"
+msgstr "Abbrechen"
+
+msgid "charging"
+msgstr "Lädt"
+
+msgid "close"
+msgstr "Schließen"
+
+msgid "confirm"
+msgstr "Bestätigen"
+
+msgid "connectivity"
+msgstr "Verbindungen"
+
+msgid "connectivity_sub"
+msgstr "WLAN, Mobilfunk, Standort, Audio"
+
+msgid "contacts"
+msgstr "Kontakte"
+
+msgid "dark"
+msgstr "Dunkel"
+
+msgid "dev_already"
+msgstr "Entwickleroptionen sind bereits aktiv"
+
+msgid "dev_disabled"
+msgstr "Entwickleroptionen deaktiviert"
+
+msgid "dev_unlocked"
+msgstr "Entwickleroptionen aktiviert"
+
+msgid "developer_options"
+msgstr "Entwickleroptionen"
+
+msgid "developer_sub"
+msgstr "USB-Terminal, Pakete, LUMUI"
+
+msgid "display_nav"
+msgstr "Anzeige und Navigation"
+
+msgid "display_nav_sub"
+msgstr "Helligkeit und Navigationsleiste"
+
+msgid "down"
+msgstr "Runter"
+
+msgid "earlier_today"
+msgstr "Heute früher"
+
+msgid "earphone_antenna_needed"
+msgstr "3,5-mm-Kopfhörer als UKW-Antenne anschließen"
+
+msgid "earphone_connected"
+msgstr "3,5-mm-Kopfhörer als Antenne verbunden"
+
+msgid "extra_large"
+msgstr "Sehr groß"
+
+msgid "files"
+msgstr "Dateien"
+
+msgid "files_media"
+msgstr "Dateien und Medien"
+
+msgid "filter_all"
+msgstr "Alle"
+
+msgid "filter_linux"
+msgstr "Linux"
+
+msgid "filter_system"
+msgstr "System"
+
+msgid "fm_radio"
+msgstr "UKW-Radio"
+
+msgid "free_storage"
+msgstr "Freier Speicher"
+
+msgid "get_app"
+msgstr "Installieren"
+
+msgid "guided_controls"
+msgstr "Geführte Tasten"
+
+msgid "guided_controls_desc"
+msgstr "Steuerung ohne Gesten mit Tasten"
+
+msgid "high_contrast"
+msgstr "Hoher Kontrast"
+
+msgid "high_contrast_desc"
+msgstr "Maximaler Kontrast für Text und Rahmen"
+
+msgid "home"
+msgstr "Start"
+
+msgid "installed"
+msgstr "Installiert"
+
+msgid "language_region"
+msgstr "Sprache und Region"
+
+msgid "language_sub"
+msgstr "Anzeigesprache und Datumsformat"
+
+msgid "large"
+msgstr "Groß"
+
+msgid "light"
+msgstr "Hell"
+
+msgid "lock"
+msgstr "Sperren"
+
+msgid "manage"
+msgstr "Verwalten"
+
+msgid "memory_usage"
+msgstr "Arbeitsspeicher"
+
+msgid "music"
+msgstr "Musik"
+
+msgid "nav_always"
+msgstr "Immer anzeigen"
+
+msgid "nav_auto"
+msgstr "Automatisch"
+
+msgid "nav_bar"
+msgstr "Virtuelle Navigationsleiste"
+
+msgid "nav_hidden"
+msgstr "Ausgeblendet"
+
+msgid "news"
+msgstr "Nachrichten"
+
+msgid "next"
+msgstr "Weiter"
+
+msgid "no_open_apps"
+msgstr "Keine offenen Apps"
+
+msgid "no_open_apps_desc"
+msgstr "Geöffnete Apps erscheinen hier zum Wechseln."
+
+msgid "notes"
+msgstr "Notizen"
+
+msgid "notifications"
+msgstr "Mitteilungen"
+
+msgid "off"
+msgstr "Aus"
+
+msgid "on"
+msgstr "Ein"
+
+msgid "on_battery"
+msgstr "Akkubetrieb"
+
+msgid "open_apps"
+msgstr "Offen"
+
+msgid "open_apps_sub"
+msgstr "Horizontal wischen oder antippen zum Fortsetzen"
+
+msgid "open_apps_title"
+msgstr "Offene Apps"
+
+msgid "personalization"
+msgstr "Personalisierung"
+
+msgid "personalization_sub"
+msgstr "Design, Akzentfarbe, Schriftgröße"
+
+msgid "personalize"
+msgstr "Personalisieren"
+
+msgid "photos"
+msgstr "Fotos"
+
+msgid "power_menu"
+msgstr "Ein und Aus"
+
+msgid "power_off"
+msgstr "Ausschalten"
+
+msgid "previous"
+msgstr "Zurück"
+
+msgid "quick"
+msgstr "Schnell"
+
+msgid "quick_actions"
+msgstr "Schnellaktionen"
+
+msgid "recent_moments"
+msgstr "Letzte Momente"
+
+msgid "reduced_motion"
+msgstr "Bewegung reduzieren"
+
+msgid "reduced_motion_desc"
+msgstr "Ruhigere Übergänge verwenden"
+
+msgid "restart"
+msgstr "Neustarten"
+
+msgid "restart_usb"
+msgstr "Im USB-Modus starten"
+
+msgid "running_processes"
+msgstr "Laufende OS-Prozesse"
+
+msgid "screen_reader"
+msgstr "Screenreader"
+
+msgid "screen_reader_desc"
+msgstr "Elemente vorlesen und Untertitel anzeigen"
+
+msgid "search"
+msgstr "Suche"
+
+msgid "search_placeholder"
+msgstr "Apps, Aktionen, Dateien suchen"
+
+msgid "select"
+msgstr "Wählen"
+
+msgid "settings"
+msgstr "Einstellungen"
+
+msgid "sleep_hint"
+msgstr "Doppeltippen oder Ein/Aus drücken zum Wecken"
+
+msgid "speak"
+msgstr "Lesen"
+
+msgid "standard"
+msgstr "Standard"
+
+msgid "store"
+msgstr "LUMOS Store"
+
+msgid "suggested_apps"
+msgstr "Empfohlene Apps"
+
+msgid "swipe_pin"
+msgstr "Für PIN nach oben wischen"
+
+msgid "swipe_unlock"
+msgstr "Zum Entsperren nach oben wischen"
+
+msgid "switch_to"
+msgstr "Öffnen"
+
+msgid "terminal"
+msgstr "Terminal"
+
+msgid "test_toast"
+msgstr "Testmeldung"
+
+msgid "text_size"
+msgstr "Textgröße"
+
+msgid "timeline"
+msgstr "Zeitachse"
+
+msgid "timeline_sub"
+msgstr "Mitteilungen, Termine und Aktivitäten"
+
+msgid "today"
+msgstr "Heute"
+
+msgid "ui_frontend"
+msgstr "UI-Engine"
+
+msgid "unlock"
+msgstr "Entsperren"
+
+msgid "up"
+msgstr "Hoch"
+
+msgid "up_next"
+msgstr "Als Nächstes"
+
+msgid "web"
+msgstr "Web"
+
+msgid "weekend_kicker"
+msgstr "DIE WOCHENENDAUSGABE"
+
+msgid "weekend_sub"
+msgstr "5 schöne Ziele in der Nähe ›"
+
+msgid "weekend_title"
+msgstr "Wochenend\nAusflüge"
+
+msgid "wifi"
+msgstr "WLAN"
+
+msgid "your_soundtrack"
+msgstr "Dein Soundtrack"
+

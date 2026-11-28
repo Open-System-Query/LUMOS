@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsPackable>true</IsPackable>
+    <PackageId>OpenSystemQuery.LUMOS.Sdk</PackageId>
+    <Version>1.0.0</Version>
+    <Description>LUMOS OS application SDK: hardware &amp; system service interfaces, app lifecycle contracts, and LUMUI rendering toolkit.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LUMOS.UI/LUMOS.UI.csproj" />
+    <ProjectReference Include="../LUMOS.Core/LUMOS.Core.csproj" />
+  </ItemGroup>
+</Project>

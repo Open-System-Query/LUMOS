@@ -1,0 +1,382 @@
+# LUMOS OS GNU Gettext Message Catalog
+msgid ""
+msgstr ""
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "about_phone"
+msgstr "Over telefoon"
+
+msgid "about_phone_sub"
+msgstr "Apparaatnaam, software en build"
+
+msgid "accent_color"
+msgstr "Accentkleur"
+
+msgid "accessibility"
+msgstr "Toegankelijkheid"
+
+msgid "accessibility_sub"
+msgstr "Schermlezer, contrast, knoppen"
+
+msgid "all_apps"
+msgstr "Alle apps"
+
+msgid "app_actions"
+msgstr "App-acties"
+
+msgid "appearance"
+msgstr "Weergave"
+
+msgid "apps"
+msgstr "Apps"
+
+msgid "back"
+msgstr "Terug"
+
+msgid "battery"
+msgstr "Batterij"
+
+msgid "battery_saver"
+msgstr "Batterijbesparing"
+
+msgid "battery_saver_auto_hint"
+msgstr "Schakelt automatisch in onder 25%"
+
+msgid "battery_saver_on"
+msgstr "Batterijbesparing is aan"
+
+msgid "battery_sub"
+msgstr "Niveau, opladen en besparing"
+
+msgid "brightness"
+msgstr "Helderheid"
+
+msgid "browser"
+msgstr "Browser"
+
+msgid "build_number"
+msgstr "Buildnummer"
+
+msgid "calculator"
+msgstr "Rekenmachine"
+
+msgid "camera"
+msgstr "Camera"
+
+msgid "camera_desc"
+msgstr "Camera en voorcamera verschijnen hier zodra het stuurprogramma actief is."
+
+msgid "camera_ready"
+msgstr "Camera wordt voorbereid"
+
+msgid "cancel"
+msgstr "Annuleren"
+
+msgid "charging"
+msgstr "Opladen"
+
+msgid "close"
+msgstr "Sluiten"
+
+msgid "confirm"
+msgstr "Bevestigen"
+
+msgid "connectivity"
+msgstr "Verbindingen"
+
+msgid "connectivity_sub"
+msgstr "Wi-Fi, mobiel, locatie, audio"
+
+msgid "contacts"
+msgstr "Contacten"
+
+msgid "dark"
+msgstr "Donker"
+
+msgid "dev_already"
+msgstr "Ontwikkelaarsopties zijn al actief"
+
+msgid "dev_disabled"
+msgstr "Ontwikkelaarsopties uitgeschakeld"
+
+msgid "dev_unlocked"
+msgstr "Ontwikkelaarsopties ingeschakeld"
+
+msgid "developer_options"
+msgstr "Opties voor ontwikkelaars"
+
+msgid "developer_sub"
+msgstr "USB-terminal, pakketten, LUMUI"
+
+msgid "display_nav"
+msgstr "Scherm en navigatie"
+
+msgid "display_nav_sub"
+msgstr "Helderheid en navigatiebalk"
+
+msgid "down"
+msgstr "Omlaag"
+
+msgid "earlier_today"
+msgstr "Eerder vandaag"
+
+msgid "earphone_antenna_needed"
+msgstr "Sluit bedrade 3.5mm oortjes aan als FM-antenne"
+
+msgid "earphone_connected"
+msgstr "3.5mm oortjes verbonden als antenne"
+
+msgid "extra_large"
+msgstr "Extra groot"
+
+msgid "files"
+msgstr "Bestanden"
+
+msgid "files_media"
+msgstr "Bestanden en media"
+
+msgid "filter_all"
+msgstr "Alles"
+
+msgid "filter_linux"
+msgstr "Linux"
+
+msgid "filter_system"
+msgstr "Systeem"
+
+msgid "fm_radio"
+msgstr "FM-radio"
+
+msgid "free_storage"
+msgstr "Vrije opslag"
+
+msgid "get_app"
+msgstr "Installeren"
+
+msgid "guided_controls"
+msgstr "Begeleide knoppen"
+
+msgid "guided_controls_desc"
+msgstr "Navigeer stap voor stap met knoppen"
+
+msgid "high_contrast"
+msgstr "Hoog contrast"
+
+msgid "high_contrast_desc"
+msgstr "Maximaal contrast voor tekst en randen"
+
+msgid "home"
+msgstr "Start"
+
+msgid "installed"
+msgstr "Geïnstalleerd"
+
+msgid "language_region"
+msgstr "Taal en regio"
+
+msgid "language_sub"
+msgstr "Weergavetaal en datumnotatie"
+
+msgid "large"
+msgstr "Groot"
+
+msgid "light"
+msgstr "Licht"
+
+msgid "lock"
+msgstr "Vergrendelen"
+
+msgid "manage"
+msgstr "Beheren"
+
+msgid "memory_usage"
+msgstr "Geheugengebruik"
+
+msgid "music"
+msgstr "Muziek"
+
+msgid "nav_always"
+msgstr "Altijd tonen"
+
+msgid "nav_auto"
+msgstr "Automatisch"
+
+msgid "nav_bar"
+msgstr "Virtuele navigatiebalk"
+
+msgid "nav_hidden"
+msgstr "Verborgen"
+
+msgid "news"
+msgstr "Nieuws"
+
+msgid "next"
+msgstr "Volgende"
+
+msgid "no_open_apps"
+msgstr "Geen geopende apps"
+
+msgid "no_open_apps_desc"
+msgstr "Geopende apps verschijnen hier om snel te wisselen."
+
+msgid "notes"
+msgstr "Notities"
+
+msgid "notifications"
+msgstr "Meldingen"
+
+msgid "off"
+msgstr "Uit"
+
+msgid "on"
+msgstr "Aan"
+
+msgid "on_battery"
+msgstr "Op batterij"
+
+msgid "open_apps"
+msgstr "Open"
+
+msgid "open_apps_sub"
+msgstr "Veeg horizontaal of tik om te hervatten"
+
+msgid "open_apps_title"
+msgstr "Open apps"
+
+msgid "personalization"
+msgstr "Personalisatie"
+
+msgid "personalization_sub"
+msgstr "Weergave, accentkleur, tekstgrootte"
+
+msgid "personalize"
+msgstr "Personaliseren"
+
+msgid "photos"
+msgstr "Foto's"
+
+msgid "power_menu"
+msgstr "Aan en uit"
+
+msgid "power_off"
+msgstr "Uitschakelen"
+
+msgid "previous"
+msgstr "Vorige"
+
+msgid "quick"
+msgstr "Snel"
+
+msgid "quick_actions"
+msgstr "Snelle acties"
+
+msgid "recent_moments"
+msgstr "Recente momenten"
+
+msgid "reduced_motion"
+msgstr "Minder beweging"
+
+msgid "reduced_motion_desc"
+msgstr "Gebruik rustigere overgangen"
+
+msgid "restart"
+msgstr "Opnieuw starten"
+
+msgid "restart_usb"
+msgstr "Starten naar USB-modus"
+
+msgid "running_processes"
+msgstr "Actieve OS-processen"
+
+msgid "screen_reader"
+msgstr "Schermlezer"
+
+msgid "screen_reader_desc"
+msgstr "Lees onderdelen voor met ondertiteling"
+
+msgid "search"
+msgstr "Zoeken"
+
+msgid "search_placeholder"
+msgstr "Zoek apps, acties, bestanden"
+
+msgid "select"
+msgstr "Kies"
+
+msgid "settings"
+msgstr "Instellingen"
+
+msgid "sleep_hint"
+msgstr "Tik tweemaal of druk op Aan/Uit om te wekken"
+
+msgid "speak"
+msgstr "Spreek"
+
+msgid "standard"
+msgstr "Standaard"
+
+msgid "store"
+msgstr "LUMOS Winkel"
+
+msgid "suggested_apps"
+msgstr "Aanbevolen apps"
+
+msgid "swipe_pin"
+msgstr "Veeg omhoog voor pincode"
+
+msgid "swipe_unlock"
+msgstr "Veeg omhoog om te ontgrendelen"
+
+msgid "switch_to"
+msgstr "Openen"
+
+msgid "terminal"
+msgstr "Terminal"
+
+msgid "test_toast"
+msgstr "Voorbeeldmelding"
+
+msgid "text_size"
+msgstr "Tekstgrootte"
+
+msgid "timeline"
+msgstr "Tijdlijn"
+
+msgid "timeline_sub"
+msgstr "Meldingen, agenda en recente activiteit"
+
+msgid "today"
+msgstr "Vandaag"
+
+msgid "ui_frontend"
+msgstr "UI-engine"
+
+msgid "unlock"
+msgstr "Ontgrendelen"
+
+msgid "up"
+msgstr "Omhoog"
+
+msgid "up_next"
+msgstr "Binnenkort"
+
+msgid "web"
+msgstr "Web"
+
+msgid "weekend_kicker"
+msgstr "DE WEEKENDEDITIE"
+
+msgid "weekend_sub"
+msgstr "5 fijne uitjes dichtbij ›"
+
+msgid "weekend_title"
+msgstr "Weekend\nEropuit"
+
+msgid "wifi"
+msgstr "Wi-Fi"
+
+msgid "your_soundtrack"
+msgstr "Jouw soundtrack"
+
