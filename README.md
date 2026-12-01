@@ -12,9 +12,9 @@ Hardware-agnostic mobile operating system written in C# (.NET 11), featuring sma
 
 ## Highlights
 
-- **Swappable UI via [LUMUI](https://github.com/open-system-query/lumui):** Switch the entire look and feel live between [Mosaic](https://github.com/Open-System-Query/LUMOS-Design-Mosaic), [Aura](https://github.com/Open-System-Query/LUMOS-Design-Aura), or your own JSON themes, or customize any of the 14 individual shell components independently in **Settings → Theme → Presentation**.
+- **Swappable UI via [LUMUI](https://github.com/open-system-query/lumui):** Switch the entire look and feel live between [Mosaic](https://github.com/Open-System-Query/lumos-design-mosaic), [Aura](https://github.com/Open-System-Query/lumos-design-aura), or your own JSON themes, or customize any of the 14 individual shell components independently in **Settings → Theme → Presentation**.
 - **Unified Live Data:** Apps publish live card information once through LUMUI; Mosaic displays it as Live Tiles and Aura displays the exact same live data as smoked-glass Widgets.
-- **Phone and Desktop Modes:** Use LUMOS as a touch-first mobile OS on the handset, or connect an external display or [LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion) for a full widescreen desktop with side-by-side multitasking and shared clipboard.
+- **Phone and Desktop Modes:** Use LUMOS as a touch-first mobile OS on the handset, or connect an external display or [LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion) for a full widescreen desktop with side-by-side multitasking and shared clipboard.
 - **Modular Applications:** 22 standalone first-party apps (`Battery`, `Browser`, `Calculator`, `Calendar`, `Camera`, `Clock`, `Compass`, `Files`, `Mail`, `Maps`, `Marketplace`, `Messenger`, `Music`, `Notes`, `People`, `Photos`, `Radio`, `Recorder`, `Tasks`, `Terminal`, `Video`, `Weather`) built against `LUMOS.Sdk`. All apps are uninstallable except `Marketplace`.
 - **System Audio Routing:** Switch system-wide output between Speaker, wired Headphones, Bluetooth, and USB Companion with per-device remembered volume and a 20% default for new devices.
 - **Privacy:** PIN lock with progressive lockout, USB lock gating, and per-app hardware/storage permissions.
@@ -27,7 +27,7 @@ Hardware-agnostic mobile operating system written in C# (.NET 11), featuring sma
 
 ## Desktop Mode
 
-Plug in a display or open [LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion) to use LUMOS in widescreen desktop mode, supporting both Mosaic and Aura workspaces, keyboard navigation, mouse drag-and-drop, and side-by-side split view.
+Plug in a display or open [LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion) to use LUMOS in widescreen desktop mode, supporting both Mosaic and Aura workspaces, keyboard navigation, mouse drag-and-drop, and side-by-side split view.
 
 <p>
   <img src="docs/media/desktop-tour.gif" alt="LUMOS desktop mode walkthrough" width="100%" />
@@ -37,7 +37,7 @@ Plug in a display or open [LUMOS-Companion](https://github.com/Open-System-Query
 
 ## Custom Themes
 
-You can create and apply custom themes as plain `.json` files with no recompilation, and the same `.json` file works in both **LUMOS** and **[LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion)**.
+You can create and apply custom themes as plain `.json` files with no recompilation, and the same `.json` file works in both **LUMOS** and **[LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion)**.
 
 ### 1. Author a Theme JSON
 
@@ -107,11 +107,11 @@ Design packs install just like any other `.lumos` app, with zero hardcoded OS ch
 3. Open **Settings → Theme → Presentation** and pick **Midnight Glass** under **Presentation pack** (switches live without rebooting).
 4. To mix individual parts (Home screen, App drawer, Bottom dock, Live widgets, App layout, App icons, Desktop workspace, Status bar, Notification shade, Timeline, Lock screen, Task switcher, Keyboard, Toasts), pick overrides right below in **Individual components**.
 
-For example design packs, see [LUMOS-Design-Mosaic](https://github.com/Open-System-Query/LUMOS-Design-Mosaic) and [LUMOS-Design-Aura](https://github.com/Open-System-Query/LUMOS-Design-Aura).
+For example design packs, see [LUMOS-Design-Mosaic](https://github.com/Open-System-Query/lumos-design-mosaic) and [LUMOS-Design-Aura](https://github.com/Open-System-Query/lumos-design-aura).
 
 ### 3. Apply to LUMOS-Companion
 
-- Click **`+ Import JSON`** in the top-right theme bar of [LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion), **or**
+- Click **`+ Import JSON`** in the top-right theme bar of [LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion), **or**
 - Place `.json` files in `%LOCALAPPDATA%\LUMOS-Companion\themes\` (Windows) / `~/.local/share/LUMOS-Companion/themes/` (Linux), **or**
 - Launch with `LUMOS-Companion --theme path/to/midnight-glass.json`.
 
@@ -140,9 +140,9 @@ ldb uninstall <app-id>
 
 - **[LUMUI](https://github.com/open-system-query/lumui):** General-purpose semantic UI framework.
 - **[LUMOS Marketplace](https://marketplace.lumosopensource.com):** Official app and design pack catalog & REST API.
-- **[LUMOS-Design-Mosaic](https://github.com/Open-System-Query/LUMOS-Design-Mosaic):** Live-tile presentation pack.
-- **[LUMOS-Design-Aura](https://github.com/Open-System-Query/LUMOS-Design-Aura):** Prismatic-backdrop, smoked-glass widget, and wave-dock presentation pack.
-- **[LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion):** Cross-platform desktop companion window.
+- **[LUMOS-Design-Mosaic](https://github.com/Open-System-Query/lumos-design-mosaic):** Live-tile presentation pack.
+- **[LUMOS-Design-Aura](https://github.com/Open-System-Query/lumos-design-aura):** Prismatic-backdrop, smoked-glass widget, and wave-dock presentation pack.
+- **[LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion):** Cross-platform desktop companion window.
 
 ## License
 

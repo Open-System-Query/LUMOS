@@ -1062,7 +1062,7 @@ internal static class LumosOsChecks
                   "defaultStartRightMargin": true,
                   "oemAccent": { "id": "partner-cyan", "displayName": "Partner Cyan", "hex": "#00B2F0" },
                   "fmRegion": "EU",
-                  "browserBookmarks": [{ "title": "LUMOS", "url": "https://github.com/Open-System-Query/LUMOS" }]
+                  "browserBookmarks": [{ "title": "LUMOS", "url": "https://github.com/Open-System-Query/lumos" }]
                 }
                 """);
             File.WriteAllText(overFile, """
